@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Speed Test</title>
+<style>
+  :root {
+    --bg: #f4f7fa;
+    --card: #ffffff;
+    --text: #0f1b2a;
+    --muted: #5a6878;
+    --line: #dde4ec;
+    --accent: #0094d4;
+    --accent-dark: #004c7a;
+    --good: #1a8a4a;
+    --warn: #b7791f;
+    --bad: #c53030;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #001c38;
+      --card: #0a2847;
+      --text: #e8f0f8;
+      --muted: #9fb2c6;
+      --line: #1d3d5f;
+      --accent: #33b4ea;
+      --accent-dark: #7fd0f2;
+      --good: #4cc47f;
+      --warn: #e0a84a;
+      --bad: #f07272;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 0 0 12px; }
+  p.sub { margin: 0 0 20px; color: var(--muted); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 520px) { .fields { grid-template-columns: 1fr; } }
+  label { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 4px; }
+  input, select {
+    width: 100%;
+    padding: 10px 12px;
+    font: inherit;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  button {
+    font: inherit;
+    font-weight: 600;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    background: var(--accent);
+    color: #fff;
+  }
+  button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--line); padding: 8px 14px; font-weight: 500; }
+  button:disabled { opacity: .5; cursor: default; }
+  .go { width: 100%; margin-top: 16px; font-size: 1.1rem; }
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  @media (max-width: 620px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric { text-align: center; padding: 8px 4px; border-radius: 8px; }
+  .metric.active { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+  .metric .name { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .metric .val { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
+  .metric .unit { font-size: .8rem; color: var(--muted); }
+  #status { margin: 12px 0 0; color: var(--muted); min-height: 1.5em; text-align: center; }
+  #verdict { margin-top: 12px; padding: 12px; border-radius: 8px; background: var(--bg); display: none; }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 12px; }
+  .bar > div { height: 100%; width: 0; background: var(--accent); transition: width .2s linear; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { color: var(--muted); font-weight: 500; font-size: .8rem; }
+  td.num, th.num { text-align: right; }
+  .row-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .empty { color: var(--muted); font-size: .9rem; }
+  .good { color: var(--good); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+  .note { font-size: .85rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Home Speed Test</h1>
+  <p class="sub">Run this from each room to see where your Wi-Fi holds up and where it drops off.</p>
+
+  <section class="card">
+    <div class="fields">
+      <div>
+        <label for="room">Room or spot</label>
+        <input id="room" list="room-list" placeholder="e.g. Office, Kitchen, Basement" autocomplete="off">
+        <datalist id="room-list"></datalist>
+      </div>
+      <div>
+        <label for="conn">Connection</label>
+        <select id="conn">
+          <option>Wi-Fi</option>
+          <option>Ethernet</option>
+          <option>Mesh node</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label for="plan-down">Plan download speed (Mbps, optional)</label>
+        <input id="plan-down" type="number" min="0" inputmode="decimal" placeholder="e.g. 500">
+      </div>
+      <div>
+        <label for="plan-up">Plan upload speed (Mbps, optional)</label>
+        <input id="plan-up" type="number" min="0" inputmode="decimal" placeholder="e.g. 50">
+      </div>
+    </div>
+    <button id="go" class="go">Start test</button>
+  </section>
+
+  <section class="card">
+    <div class="metrics">
+      <div class="metric" id="m-ping"><div class="name">Ping</div><div class="val" id="v-ping">--</div><div class="unit">ms</div></div>
+      <div class="metric" id="m-jitter"><div class="name">Jitter</div><div class="val" id="v-jitter">--</div><div class="unit">ms</div></div>
+      <div class="metric" id="m-down"><div class="name">Download</div><div class="val" id="v-down">--</div><div class="unit">Mbps</div></div>
+      <div class="metric" id="m-up"><div class="name">Upload</div><div class="val" id="v-up">--</div><div class="unit">Mbps</div></div>
+    </div>
+    <div class="bar"><div id="progress"></div></div>
+    <p id="status">Ready.</p>
+    <div id="verdict"></div>
+  </section>
+
+  <section class="card">
+    <h2>Average by room</h2>
+    <div class="table-wrap"><table id="rooms"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>History</h2>
+    <div class="table-wrap"><table id="history"></table></div>
+    <div class="row-actions">
+      <button class="secondary" id="export">Export CSV</button>
+      <button class="secondary" id="clear">Clear history</button>
+    </div>
+    <p class="note">History is saved in this browser on this device only. Export the CSV to combine results from several devices.</p>
+  </section>
+
+  <p class="note">Tests run against Cloudflare's public speed test servers (speed.cloudflare.com), the same ones behind their own speed test page. Each run uses about 20 seconds of full-speed traffic, roughly 1.3 GB on a gigabit plan. Keep that in mind on a capped or metered connection.</p>
+</main>
+
+<script>
+(() => {
+  // Override with ?server=http://host:port for local testing.
+  const SERVER = new URLSearchParams(location.search).get('server') || 'https://speed.cloudflare.com';
+  const PING_COUNT = 20;
+  const DOWN_SECONDS = 10;
+  const UP_SECONDS = 10;
+  const WARMUP_SECONDS = 2;
+  const STREAMS = 4;
+  const STORE_KEY = 'home-speedtest-history-v1';
+  const PREFS_KEY = 'home-speedtest-prefs-v1';
+
+  const $ = id => document.getElementById(id);
+  let running = false;
+  let stopRequested = false;
+
+  // ---------- storage (wrapped: private mode can throw) ----------
+  function load(key, fallback) {
+    try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
+  }
+
+  // ---------- helpers ----------
+  const now = () => performance.now();
+  const mbps = (bytes, ms) => ms > 0 ? (bytes * 8) / (ms / 1000) / 1e6 : 0;
+  const median = arr => { const s = [...arr].sort((a, b) => a - b); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+  const fmt = v => v == null || !isFinite(v) ? '--' : v >= 100 ? v.toFixed(0) : v.toFixed(1);
+  const bust = () => `${Date.now()}${Math.random().toString(36).slice(2, 8)}`;
+
+  function setActive(id) {
+    ['m-ping', 'm-jitter', 'm-down', 'm-up'].forEach(m => $(m).classList.toggle('active', m === id));
+  }
+  function setProgress(frac) { $('progress').style.width = `${Math.min(100, frac * 100)}%`; }
+  function status(msg) { $('status').textContent = msg; }
+
+  // ---------- latency ----------
+  async function measurePing() {
+    setActive('m-ping');
+    status('Measuring ping...');
+    const samples = [];
+    for (let i = 0; i < PING_COUNT && !stopRequested; i++) {
+      const t0 = now();
+      const res = await fetch(`${SERVER}/__down?bytes=0&r=${bust()}`, { cache: 'no-store' });
+      await res.arrayBuffer();
+      const rtt = now() - t0;
+      if (i > 0) samples.push(rtt); // first request includes connection setup
+      if (samples.length) $('v-ping').textContent = fmt(median(samples));
+      setProgress((i + 1) / PING_COUNT * 0.1);
+    }
+    const ping = median(samples);
+    let jitter = 0;
+    for (let i = 1; i < samples.length; i++) jitter += Math.abs(samples[i] - samples[i - 1]);
+    jitter = samples.length > 1 ? jitter / (samples.length - 1) : 0;
+    $('v-ping').textContent = fmt(ping);
+    $('v-jitter').textContent = fmt(jitter);
+    return { ping, jitter };
+  }
+
+  // ---------- download: parallel streams, count bytes as they arrive ----------
+  async function measureDownload() {
+    setActive('m-down');
+    status('Measuring download...');
+    const start = now();
+    const end = start + DOWN_SECONDS * 1000;
+    const warmEnd = start + WARMUP_SECONDS * 1000;
+    let total = 0, warmBytes = 0, warmMarked = false;
+    const controllers = [];
+
+    async function stream() {
+      while (now() < end && !stopRequested) {
+        const ctrl = new AbortController();
+        controllers.push(ctrl);
+        try {
+          const res = await fetch(`${SERVER}/__down?bytes=50000000&r=${bust()}`, { cache: 'no-store', signal: ctrl.signal });
+          const reader = res.body.getReader();
+          while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            total += value.length;
+            if (now() >= end || stopRequested) { ctrl.abort(); break; }
+          }
+        } catch (e) {
+          if (e.name !== 'AbortError') throw e;
+        }
+      }
+    }
+
+    const ticker = setInterval(() => {
+      const t = now();
+      if (!warmMarked && t >= warmEnd) { warmBytes = total; warmMarked = true; }
+      const live = warmMarked ? mbps(total - warmBytes, t - warmEnd) : mbps(total, t - start);
+      $('v-down').textContent = fmt(live);
+      setProgress(0.1 + (t - start) / (DOWN_SECONDS * 1000) * 0.45);
+    }, 200);
+
+    try {
+      await Promise.all(Array.from({ length: STREAMS }, stream));
+    } finally {
+      clearInterval(ticker);
+      controllers.forEach(c => c.abort());
+    }
+    const elapsed = now() - start;
+    const result = warmMarked ? mbps(total - warmBytes, Math.min(now(), end) - warmEnd) : mbps(total, elapsed);
+    $('v-down').textContent = fmt(result);
+    return result;
+  }
+
+  // ---------- upload: parallel POSTs, chunk size grows until each takes about a second ----------
+  function makePayload(size) {
+    const block = new Uint8Array(65536);
+    crypto.getRandomValues(block);
+    const parts = [];
+    for (let n = 0; n < size; n += block.length) parts.push(n + block.length <= size ? block : block.subarray(0, size - n));
+    // text/plain keeps this a CORS "simple" request, so no preflight is needed.
+    return new Blob(parts, { type: 'text/plain' });
+  }
+
+  async function measureUpload() {
+    setActive('m-up');
+    status('Measuring upload...');
+    const start = now();
+    const end = start + UP_SECONDS * 1000;
+    const done = []; // {t0, t1, bytes}
+    const controllers = [];
+    const payloads = new Map();
+    const payload = size => { if (!payloads.has(size)) payloads.set(size, makePayload(size)); return payloads.get(size); };
+
+    async function stream() {
+      let size = 256 * 1024;
+      while (now() < end && !stopRequested) {
+        const ctrl = new AbortController();
+        controllers.push(ctrl);
+        const t0 = now();
+        try {
+          const res = await fetch(`${SERVER}/__up?r=${bust()}`, { method: 'POST', body: payload(size), cache: 'no-store', signal: ctrl.signal });
+          await res.arrayBuffer();
+        } catch (e) {
+          if (e.name === 'AbortError') break;
+          throw e;
+        }
+        const t1 = now();
+        done.push({ t0, t1, bytes: size });
+        if (t1 - t0 < 1000 && size < 32 * 1024 * 1024) size *= 2;
+      }
+    }
+
+    function current() {
+      if (!done.length) return 0;
+      const late = done.filter(d => d.t0 - start >= WARMUP_SECONDS * 1000 * 0.5);
+      const set = late.length >= STREAMS ? late : done;
+      const t0 = Math.min(...set.map(d => d.t0));
+      const t1 = Math.max(...set.map(d => d.t1));
+      return mbps(set.reduce((s, d) => s + d.bytes, 0), t1 - t0);
+    }
+
+    const ticker = setInterval(() => {
+      $('v-up').textContent = fmt(current());
+      setProgress(0.55 + (now() - start) / (UP_SECONDS * 1000) * 0.45);
+      if (now() >= end) controllers.forEach(c => c.abort());
+    }, 200);
+
+    try {
+      await Promise.all(Array.from({ length: STREAMS }, stream));
+    } finally {
+      clearInterval(ticker);
+      controllers.forEach(c => c.abort());
+    }
+    const result = current();
+    $('v-up').textContent = fmt(result);
+    return result;
+  }
+
+  // ---------- verdict ----------
+  function verdict(r, planDown, planUp) {
+    const lines = [];
+    const pct = (v, plan) => Math.round(v / plan * 100);
+    const cls = p => p >= 80 ? 'good' : p >= 50 ? 'warn' : 'bad';
+    if (planDown > 0) { const p = pct(r.down, planDown); lines.push(`Download is <b class="${cls(p)}">${p}%</b> of your plan.`); }
+    if (planUp > 0) { const p = pct(r.up, planUp); lines.push(`Upload is <b class="${cls(p)}">${p}%</b> of your plan.`); }
+
+    const uses = [];
+    if (r.down >= 25) uses.push('4K streaming');
+    else if (r.down >= 5) uses.push('HD streaming');
+    if (r.up >= 3 && r.ping < 100) uses.push('video calls');
+    if (r.ping < 50 && r.jitter < 15) uses.push('online gaming');
+    lines.push(uses.length ? `Good enough here for ${uses.join(', ')}.` : 'This spot is too slow for streaming or video calls.');
+    if (r.jitter >= 30) lines.push('<span class="warn">Jitter is high, which usually points to Wi-Fi interference or a busy network.</span>');
+
+    const box = $('verdict');
+    box.innerHTML = lines.join(' ');
+    box.style.display = 'block';
+  }
+
+  // ---------- history ----------
+  function renderHistory() {
+    const hist = load(STORE_KEY, []);
+    const rooms = [...new Set(hist.map(h => h.room))];
+    $('room-list').innerHTML = rooms.map(r => `<option value="${esc(r)}">`).join('');
+
+    if (!hist.length) {
+      $('history').innerHTML = '<tr><td class="empty">No tests yet.</td></tr>';
+      $('rooms').innerHTML = '<tr><td class="empty">Run a test in a few rooms to compare them.</td></tr>';
+      return;
+    }
+
+    $('history').innerHTML =
+      '<tr><th>When</th><th>Room</th><th>Conn.</th><th class="num">Down</th><th class="num">Up</th><th class="num">Ping</th><th class="num">Jitter</th></tr>' +
+      hist.slice().reverse().map(h => `<tr>
+        <td>${new Date(h.time).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}</td>
+        <td>${esc(h.room)}</td><td>${esc(h.conn)}</td>
+        <td class="num">${fmt(h.down)}</td><td class="num">${fmt(h.up)}</td>
+        <td class="num">${fmt(h.ping)}</td><td class="num">${fmt(h.jitter)}</td></tr>`).join('');
+
+    const best = Math.max(...hist.map(h => h.down));
+    const byRoom = rooms.map(room => {
+      const rs = hist.filter(h => h.room === room);
+      const avg = k => rs.reduce((s, h) => s + h[k], 0) / rs.length;
+      return { room, n: rs.length, down: avg('down'), up: avg('up'), ping: avg('ping') };
+    }).sort((a, b) => b.down - a.down);
+
+    $('rooms').innerHTML =
+      '<tr><th>Room</th><th class="num">Tests</th><th class="num">Down</th><th class="num">Up</th><th class="num">Ping</th><th class="num">vs. best spot</th></tr>' +
+      byRoom.map(r => {
+        const p = best > 0 ? Math.round(r.down / best * 100) : 0;
+        const c = p >= 70 ? 'good' : p >= 40 ? 'warn' : 'bad';
+        return `<tr><td>${esc(r.room)}</td><td class="num">${r.n}</td><td class="num">${fmt(r.down)}</td>
+          <td class="num">${fmt(r.up)}</td><td class="num">${fmt(r.ping)}</td><td class="num ${c}">${p}%</td></tr>`;
+      }).join('');
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function exportCsv() {
+    const hist = load(STORE_KEY, []);
+    const q = v => `"${String(v).replace(/"/g, '""')}"`;
+    const rows = [['time', 'room', 'connection', 'download_mbps', 'upload_mbps', 'ping_ms', 'jitter_ms']]
+      .concat(hist.map(h => [h.time, q(h.room), q(h.conn), h.down.toFixed(2), h.up.toFixed(2), h.ping.toFixed(1), h.jitter.toFixed(1)]));
+    const blob = new Blob([rows.map(r => r.join(',')).join('\n')], { type: 'text/csv' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `speedtest-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  // ---------- run ----------
+  async function run() {
+    if (running) { stopRequested = true; status('Stopping...'); return; }
+    const room = $('room').value.trim() || 'Unlabeled';
+    const conn = $('conn').value;
+    const planDown = parseFloat($('plan-down').value) || 0;
+    const planUp = parseFloat($('plan-up').value) || 0;
+    save(PREFS_KEY, { room, conn, planDown: $('plan-down').value, planUp: $('plan-up').value });
+
+    running = true; stopRequested = false;
+    $('go').textContent = 'Stop';
+    $('verdict').style.display = 'none';
+    ['v-ping', 'v-jitter', 'v-down', 'v-up'].forEach(id => $(id).textContent = '--');
+    setProgress(0);
+
+    try {
+      const { ping, jitter } = await measurePing();
+      if (stopRequested) throw new Error('stopped');
+      const down = await measureDownload();
+      if (stopRequested) throw new Error('stopped');
+      const up = await measureUpload();
+      if (stopRequested) throw new Error('stopped');
+
+      const result = { time: new Date().toISOString(), room, conn, ping, jitter, down, up };
+      const hist = load(STORE_KEY, []);
+      hist.push(result);
+      save(STORE_KEY, hist);
+      renderHistory();
+      verdict(result, planDown, planUp);
+      setProgress(1);
+      status(`Done. Saved as "${room}".`);
+    } catch (e) {
+      status(e.message === 'stopped' ? 'Stopped. Nothing was saved.' : `Test failed: ${e.message}. Check that this device is online and try again.`);
+    } finally {
+      running = false;
+      setActive(null);
+      $('go').textContent = 'Start test';
+    }
+  }
+
+  // ---------- init ----------
+  const prefs = load(PREFS_KEY, {});
+  if (prefs.room) $('room').value = prefs.room;
+  if (prefs.conn) $('conn').value = prefs.conn;
+  if (prefs.planDown) $('plan-down').value = prefs.planDown;
+  if (prefs.planUp) $('plan-up').value = prefs.planUp;
+
+  $('go').addEventListener('click', run);
+  $('export').addEventListener('click', exportCsv);
+  $('clear').addEventListener('click', () => {
+    if (confirm('Delete all saved results on this device?')) { save(STORE_KEY, []); renderHistory(); }
+  });
+  renderHistory();
+})();
+</script>
+</body>
+</html>
