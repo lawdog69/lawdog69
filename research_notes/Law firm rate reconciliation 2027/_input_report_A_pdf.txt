@@ -1,0 +1,720 @@
+StandardAero Legal Department
+
+
+
+U.S. law firm rate increases, 2026 to 2027
+U.S. outside counsel market research for StandardAero / December 8, 2026
+For a preliminary U.S. outside counsel budget, 6%–7% is a defensible estimate of the increase in
+hourly rates paid to firms in 2027. Kiplinger published that range for 2027. LawVision’s survey of
+80 industry professionals points in the same direction. Fifty-nine percent expected the pace of rate
+increases to hold, with the remainder evenly divided on acceleration or deceleration.1
+I would use 6.5% only for hourly fees that still lack a better estimate. For a firm with a known 2027
+schedule, use the agreed rates and their effective dates. For the rest, the type of firm and the work it
+handles can move the estimate several percentage points in either direction.
+The federal price index for offices of lawyers rose 6.3% from October 2025 to October 2026.
+Within corporate invoices, concentrations matter more. Top-25 M&A partner rates rose 13.3%,
+while IP partner and associate rates rose 13.9% and 4.7%, respectively, in a separate dataset.2
+Starting assumptions for 2027
+Outside counsel segment                                                              Low                Base               High
+Solo or small local general practice                                                   0%                2%                  5%
+Regional or midsize commercial firm                                                    3%              5.5%                  8%
+Am Law Second Hundred                                                                  3%                7%                 10%
+Am Law 100, diversified work                                                           6%                9%                 12%
+Elite partner on specialist or major transaction work                                  8%               12%                 16%
+Illustrative planning assumptions developed for this report. The base cases use the current segment evidence on pages 4
+–5. The endpoints are sensitivity tests and carry no statistical probability. A contracted freeze overrides any row.
+
+What the differences mean in dollars
+On $1 million of continuing hourly work at 2026 prices, the 2% small-firm assumption adds
+$20,000. The 9% Am Law 100 assumption adds $90,000. The same 10% request also has a
+different cost at different starting rates, $30 an hour on a $300 rate and $190 an hour on a $1,900
+rate.
+The report covers U.S. dollar rates, ten corporate legal markets, all 50 states and D.C., and 30
+practice categories. As of December 8, public evidence includes individual 2027 schedules and
+forecasts. Nationwide realized 2027 increases by city, specialty, and firm size will require 2027
+billings.
+
+
+
+
+1 Kiplinger, Business Costs Special Report, 2027 outlook / LawVision, 2026 Pricing Flash Survey, July 21, 2026
+2 U.S. Bureau of Labor Statistics, Producer Price Index, Legal Services, October 2026 / Brightflag, 2026 Law Firm Billing Rates
+Report, methodology and exhibits / Wolters Kluwer, LegalVIEW Insights, Q4 2026 findings
+
+
+                                                                                                    U.S. outside counsel rates    1
+StandardAero Legal Department
+
+
+
+1. The national evidence
+Four different numbers can appear in the same negotiation. A firm has a standard rate, requests a
+client rate, works at an agreed rate, and ultimately bills and collects a fee. The distinction matters
+when a firm says its request is “at market.”
+Source and period                       What it measured                                                              Result
+Kiplinger, 2027 outlook                 Published forecast of hourly rates paid to law                             +6%–7%
+                                        firms
+LawVision, 2026 survey looking          Respondents expecting the pace of increases to                                   59%
+to FY 2027                              continue
+PERSUIT, 2026 rate cycle                Average U.S. proposed increase across tiers /                     +11.8% / +14.1%
+                                        U.S. Global 50
+Thomson Reuters, Jan–June 2026          Agreed (worked) rate growth, all segments                                      +7.1%
+Thomson Reuters, Q3 2026                Worked rate growth, all segments                                               +7.3%
+CounselLink, Jan–July 2026 vs.          Partner / associate rate growth on paid corporate                    +5.6% / +7.9%
+same months 2025                        invoices
+Clio, July 2025 to July 2026            U.S. lawyer average on its platform, $349 to                                   +4.9%
+                                        $366
+Each row uses the publisher’s population and measure. The Clio change is calculated from its July series. Its separate
+2026 state and practice tables report a $362 national lawyer average.3
+
+How much weight to give the forecast
+Kiplinger provides a numerical outlook but no timekeeper-level sample or confidence interval for
+the legal-fees estimate. LawVision provides an independent check on direction. In its 2026 survey,
+44% reported increases of 6%–9% and 27% reported increases above 10%. The survey does not
+specify what any given client will accept in 2027.4
+The gap between PERSUIT’s proposals and CounselLink’s paid-invoice results is informative, but
+the firms and clients differ. Subtracting the two would give a spurious measure of negotiation
+savings. Likewise, the Thomson Reuters report titled for 2027 measures rates through June 2026.5
+
+
+
+
+3 Kiplinger, Business Costs Special Report, 2027 outlook / LawVision, 2026 Pricing Flash Survey, July 21, 2026 / PERSUIT, 7
+Key Trends in Law Firm Rate Negotiations in 2026 / Thomson Reuters Institute, Law Firm Rates Report 2027, June 2026 data /
+Thomson Reuters Institute, Law Firm Financial Index, Q3 2026 / LexisNexis CounselLink, 2026 Mid-Year Special Edition findings
+/ Clio, Compare Average Lawyer Hourly Rates, October 2026 tables
+4 Kiplinger, Business Costs Special Report, 2027 outlook / LawVision, 2026 Pricing Flash Survey, July 21, 2026
+5 PERSUIT, 7 Key Trends in Law Firm Rate Negotiations in 2026 / LexisNexis CounselLink, 2026 Mid-Year Special Edition
+findings / Thomson Reuters Institute, Law Firm Rates Report 2027, June 2026 data
+
+
+                                                                                                 U.S. outside counsel rates   2
+StandardAero Legal Department
+
+
+
+2. Publicly documented 2027 rate terms
+These records compare the same firm and client across years. The municipal records disclose
+discounts and multi-year schedules rarely visible in commercial engagements. They provide direct
+evidence of specific prices, with the status of each record shown below.
+Location and engagement                         2026        2027       Change Public record
+Nutley, NJ · O’Toole Scrivo,                    $295        $295          0.0% Authorizing resolutions in both years
+employment advice
+Sartell, MN · Eckberg Lammers,                  $245        $255         +4.1% Council packet, three-year schedule
+general legal
+Same · litigation                               $295        $305         +3.4% Same schedule
+Same · labor and employment                     $310        $320         +3.2% Same schedule
+Same · paralegal, general legal                 $175        $185         +5.7% Same schedule
+Fort Smith, AR · Daily & Woods,                 $200        $220        +10.0% Proposed annual schedules
+attorney
+Same · paralegal                                 $70         $70          0.0% Same proposals
+Westminster, CA · Rutan & Tucker,               $325        $365        +12.3% Firm request for Jan. 1, 2027
+personnel and labor negotiations
+USD per hour. Nutley authorized execution. The other entries are reported at the stage established by the cited records.
+Multiple rows for one client reflect the same negotiation. The California packet identifies $325 as current but gives
+inconsistent dates for the previous adjustment.6
+
+An announced Big Law increase with no published percentage in the filing
+In a Southern District of Texas Chapter 11 retention filing, Latham & Watkins stated it would raise
+rates January 1, 2027 and give separate notice. The declaration listed 2026 partners at $1,895–
+$3,050 and associates at $945–$1,850 an hour. The filing provides neither a new schedule nor a
+percentage. It also states the firm would not vary the engagement’s rates with the bankruptcy
+venue.7
+The contrast within labor work is particularly useful. The New Jersey engagement held its rate, the
+Minnesota schedule rose $10, and the California lawyer requested $40 more at a client-specific
+discount. None of those numbers establishes a U.S. employment-law increase.
+
+
+
+
+6 Township of Nutley, November 17, 2025 resolutions, employment counsel / Township of Nutley, November 5, 2026 resolutions,
+employment counsel / City of Sartell, July 28, 2025 council packet, civil legal services fee schedule / Talk Business & Politics,
+December 2025, quoting Fort Smith’s 2026 fee schedule / City of Fort Smith, December 1, 2026 board packet, item 13A / Midway
+City Sanitary District, November 17, 2026 packet, item 7G and firm letter
+7 U.S. Bankruptcy Court, S.D. Texas, No. 26-90126, Doc. 226 and Ex. 1, ¶¶14–15
+
+                                                                                                   U.S. outside counsel rates   3
+StandardAero Legal Department
+
+
+
+3. Firm size and the 2027 budget
+Am Law ranks firms by revenue. CounselLink uses attorney headcount, and 8am uses employee
+count. A firm with 500 lawyers may fall in different revenue tiers, and a small office may belong to
+a national firm. Use the firm’s rank when benchmarking Big Law and the actual service model
+when benchmarking smaller firms.
+Segment                     2026 evidence                                   Interpretation for 2027
+Solo and small local        8am found no hourly-rate change for      Use 0%–5% for routine local work until the
+practices                   solos or firms with 2–5 employees. Firms firm provides terms. The 2% base allows
+                            with 6–10 employees rose 4.3%.           some movement despite the flat reading.
+Regional / midsize          Thomson Reuters midsize worked rates            5.5% is a close budget proxy. A designated
+commercial                  rose 5.4% through June and 5.4% in Q3.          midsize financial-panel firm is generally a
+                                                                            better peer for commercial counsel than a
+                                                                            six-person office.
+Am Law 101–200              Worked rates rose 7.2% through June in          Use 7% provisionally, with a lower case for
+                            Thomson Reuters. Brightflag found               relationships showing discounts or little
+                            billed rates declined in its sample.            change. The two measures come from
+                                                                            different populations.
+Am Law 1–100                Worked rates rose 9.7% through June and 9% is a reasonable base for a mixed book of
+                            9.4% in Q3. Brightflag’s blended billed work at these firms. Top-25 partner-heavy
+                            rate rose 8.1% to $1,248.               matters merit their own forecast.
+Elite specialist or         Brightflag’s top-25 partner average rose        Use 12% as a base for concentrated
+top-25 partner              16.7% to $1,909. Top-25 M&A partners            premium work and test 16%. A small
+                            rose 13.3%.                                     specialist boutique can fall here if its actual
+                                                                            rates and alternatives support it.
+Evidence behind the segment assumptions. The Brightflag 2026 figures cover January–June and use full prior-year data.
+Survey and vendor segment labels are preserved.8
+
+Firm size alone misses negotiated outcomes. CounselLink found roughly one in five partners had
+flat rates and more than 15% had lower rates. For roughly the bottom 60% of partners by prior-year
+rate, median increases were at or near zero. A firm can reasonably present a different result for
+different clients.9
+
+
+
+
+8 8am, SMB Law Billing and Payments Report, fall 2026 / Thomson Reuters Institute, Law Firm Rates Report 2027, June 2026
+data / Thomson Reuters Institute, Q3 2026 midsize firm analysis / Brightflag, 2026 Law Firm Billing Rates Report, methodology
+and exhibits
+9 LexisNexis CounselLink, 2026 Mid-Year Special Edition findings
+
+                                                                                                  U.S. outside counsel rates    4
+StandardAero Legal Department
+
+
+
+4. Rates by timekeeper and office size
+At the largest firms, reviewing partner increases alone can miss the biggest change. On
+CounselLink paid invoices, associates at firms with more than 750 lawyers rose 11.1%, compared
+with 7.9% for partners. In the largest quartile within that group, associate increases reached
+approximately 14%.10
+ Am Law revenue rank                                    Partner                  Associate                    Paralegal / clerk
+ 1–25                                                    $1,909                      $1,208                                 $641
+ 26–50                                                   $1,695                      $1,139                                 $461
+ 51–75                                                      $971                       $778                                 $379
+ 76–100                                                  $1,004                        $828                                 $306
+Brightflag average billed hourly rates, first half of 2026. An associate in the top 25 cost $204 more per hour than the
+average partner in ranks 76–100. The rank bands do not rise in a strict sequence.11
+
+Smaller practices in a single market
+Michigan’s bar survey gives a way to compare local offices. Respondents reported their principal
+practice rates. The 2026 publication describes the survey as requesting 2025 billing information. Its
+medians separate local office size from the national firm’s footprint.12
+ Attorneys in local office                        Respondents              Median hourly rate                       Middle 50%
+ 1                                                           608                            $313                      $250–$395
+ 2                                                           211                            $350                      $283–$400
+ 3                                                           153                            $325                      $275–$400
+ 4–6                                                         277                            $350                      $285–$445
+ 7–10                                                        170                            $350                      $275–$460
+ 11–20                                                       177                            $395                      $285–$505
+ 21–50                                                       232                            $450                      $300–$578
+State Bar of Michigan, table 5. Middle 50% is the interval from the 25th to the 75th percentile. Local office size alone
+cannot identify a small independent firm.13
+
+A small-firm increase can also show up in hours charged. In 8am’s two-to-five-employee cohort the
+hourly rate was flat while dollars billed per case rose 6.0%. The same firms were compared across
+the two half-years. Measuring the rate and the matter budget separately captures this difference.14
+
+
+
+
+10 LexisNexis CounselLink, 2026 Mid-Year Special Edition findings
+11 Brightflag, 2026 rates by role and firm tier, chart / Brightflag, 2026 Law Firm Billing Rates Report, methodology and exhibits
+12 State Bar of Michigan, Economics of Law Survey 2026, tables 3, 5–7
+13 State Bar of Michigan, Economics of Law Survey 2026, tables 3, 5–7
+14 8am, SMB Law Billing and Payments Report, fall 2026
+
+                                                                                                     U.S. outside counsel rates     5
+StandardAero Legal Department
+
+
+
+5. Practice areas and the 2027 outlook
+Select the type of work first. A recurring question about an employee, a nationwide class action, and
+a transaction involving workforce integration can all be coded to employment. Their natural peer
+firms, staffing, and rates can be quite different.
+Practice and assignment         Public evidence entering 2027                     Provisional 2027 rate change
+M&A and major corporate Top-25 M&A partners averaged $2,089/hour, 8%–16% for a premium partner. Use the
+transactions            +13.3%. Top-25 corporate partners averaged firm-tier range for the rest of the team.
+                        $1,940, +14.6%.
+Commercial and corporate Clio corporate litigation rose $460 to $484              3%–8% for regional cases. Use 6%–12%
+litigation               (+5.2%). Civil litigation rose $351 to $368              for a national Am Law 100 team, with
+                         (+4.8%). LawVision found strong                          trial counsel priced separately.
+                         expectations of demand.
+Labor and employment            Clio’s lawyer average rose $385 to $388      0%–5% for routine local advice, 3%–8%
+                                (+0.8%). Public 2027 fee schedules on page 3 for regional defense. Use the national
+                                vary substantially.                          team’s tier for complex multi-state cases.
+Intellectual property           LegalVIEW’s 2026 YTD IP partners rose             3%–8% for comparable regional work.
+                                13.9% and associates 4.7%. Clio’s general IP      Test 8%–16% for premium partner-led
+                                figure rose $450 to $461 (+2.4%).                 disputes or licensing.
+Privacy, cyber and data         CounselLink found 2025 privacy partners           Use the actual provider tier. Model a
+protection                      rose 8.4% and the median exceeded $1,000.         routine DSAR separately from urgent
+                                Privacy and environmental work showed             incident response or enforcement.
+                                notable movement in 2026.
+Bankruptcy and                  Clio’s average lawyer rate rose $456 to $481      3%–8% for regional creditor work. For
+restructuring                   (+5.5%). The Latham Chapter 11 filing on          national lead debtor counsel use the
+                                page 3 illustrates the upper end of this          premium range pending a quote.
+                                market.
+Ranges are this report’s planning judgments. Clio movements compare its 2025 and 2026 published tables. Neither the
+Clio average nor the premium partner rate is an estimate of a particular firm’s 2027 increase. 15
+
+
+
+
+15 Brightflag, 2026 Law Firm Billing Rates Report, methodology and exhibits / Clio, 2025 Legal Trends Report, appendix A, state
+and practice tables / Clio, Compare Average Lawyer Hourly Rates, October 2026 tables / LawVision, 2026 Pricing Flash Survey,
+July 21, 2026 / Wolters Kluwer, LegalVIEW Insights, Q4 2026 findings / LexisNexis CounselLink, 2026 Trends Report, 2025
+paid invoices / LexisNexis CounselLink, 2026 Mid-Year Special Edition findings / U.S. Bankruptcy Court, S.D. Texas, No. 26-
+90126, Doc. 226 and Ex. 1, ¶¶14–15
+
+
+                                                                                                  U.S. outside counsel rates   6
+StandardAero Legal Department
+
+
+
+6. Specialty work for an aerospace manufacturer
+Assignment                       Closest evidence                               Budget treatment
+Government contracts, bid        Clio’s government category covers broad        Match the individual lawyer and practice.
+protests and procurement         work. It does not identify protest counsel,    Use a regional or national firm scenario for
+advice                           claims against the government, or              routine advice. Request separate phase
+                                 classified work.                               prices for a protest or claim.
+Export controls, sanctions,      The public benchmarks reviewed do not          Use the retained specialist’s actual 2026
+CFIUS and investigations         isolate a 2027 increase for these              client rate. Test the premium range only
+                                 specialists. D.C. Big Law office rates on      where expertise and competing quotes
+                                 page 9 illustrate the price level for a        support it.
+                                 national team.
+Aircraft and engine              AIPLA reported a $480 median 2024 rate Use per-filing or prosecution-stage fees for
+licensing, patents and           among 40 responding private-firm equity recurring work. Price an OEM licensing
+trademarks                       partners with mechanical or aerospace   dispute or infringement action separately.
+                                 engineering backgrounds.
+Commercial agreements,           Clio’s contracts category rose 4.1% and        For leases, contract support and routine site
+real estate and                  real estate rose 6.7%. Michigan’s              work, use the regional tier. For a contested
+environmental                    historical environmental median was            remediation or multi-site transaction, quote
+                                 $410 (28 respondents).                         the specialist team.
+Competition, antitrust and       The broad administrative and litigation        Separate routine advice from merger
+white collar                     tables cover adjacent services. Public         clearance or a government investigation.
+                                 national 2027 price changes for these          Check role, office and phase before
+                                 specialties could not be verified.             applying the premium tier.
+Tax, immigration,                The appendix compares each practice            Test a recurring task against its flat fee or
+collections and insured          year over year. Michigan defense-side          panel schedule. Value coverage disputes, tax
+claims                           insurance specialists reported a $200          controversy and complex immigration work
+                                 median versus $500 on the plaintiff side.      independently.
+Direct and proxy evidence for these assignments. The AIPLA figure describes technical background and an earlier
+survey year. It does not measure the price of aircraft regulatory work.16
+
+Wolters Kluwer identified manufacturing among the industries with the highest legal rate increases
+in 2025. Its early 2026 findings shifted toward healthcare and technology. An industry-wide
+manufacturing surcharge would therefore be a weak basis for pricing an individual StandardAero
+matter.17
+
+
+
+
+16 AIPLA, 2025 Report of the Economic Survey, Q41, private-firm equity partners / State Bar of Michigan, Economics of Law
+Survey 2026, tables 3, 5–7 / Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average
+Lawyer Hourly Rates, October 2026 tables
+17 Wolters Kluwer, LegalVIEW Insights 2026-2, manufacturing and industry findings
+
+                                                                                                   U.S. outside counsel rates   7
+StandardAero Legal Department
+
+
+
+7. Specialty and geography together
+An IP partner comparison illustrates what happens when the comparison is narrowed to a single
+practice and role. AIPLA’s survey reports rates by geography for private-firm equity partners. The
+table shows selected results for work in 2024, the latest comparable edition identified in this
+research. It is a historical check for specialty work.
+IP equity partners, selected places                                      Median hourly rate                Respondents
+Chicago metro                                                                         $640                                 14
+New York City metro                                                                   $580                                 14
+California                                                                            $560                                 15
+Texas                                                                                 $540                                  8
+Washington, D.C. metro                                                                $520                                 24
+Boston metro                                                                          $470                                  7
+Minneapolis–St. Paul metro                                                            $390                                 10
+All responding equity partners                                                        $510                             186
+AIPLA, 2025 economic survey, Q41. Rates rounded by the publisher. The local cells are small and refer to distinct
+groups of respondents. The table should not be used to estimate an annual increase.18
+
+Two comparisons that change the answer
+For a regional employer in Michigan, the bar survey reported a $400 defense-side employment
+median (77 responses) and a $455 business/commercial litigation median (285). Downtown
+Detroit’s all-practice median was $555, compared with $300 elsewhere in Detroit. These two cuts
+answer different questions. The tables do not establish the downtown rate for an employment-
+defense partner.19
+For a patent matter, separate the lawyer’s role from the work product. LegalVIEW observed a 9.2
+percentage-point difference between partner and associate IP growth in 2026. If their shares of 2026
+fees were equal, repeating those increases on unchanged hours would raise that team’s fees 9.3%. A
+team with only 20% of prior fees attributable to partners would instead rise 6.5%. Both are
+illustrative 2027 scenarios based on 2026 growth.20
+
+
+
+
+18 AIPLA, 2025 Report of the Economic Survey, Q41, private-firm equity partners
+19 State Bar of Michigan, Economics of Law Survey 2026, tables 3, 5–7
+20 Wolters Kluwer, LegalVIEW Insights, Q4 2026 findings
+
+                                                                                              U.S. outside counsel rates    8
+StandardAero Legal Department
+
+
+
+8. Ten metropolitan corporate legal markets
+Brightflag’s Am Law 100 data compare billed partner rates in the same metros. The highest 2026
+dollar rate was New York’s $2,038. The fastest increase among the ten displayed below was
+Washington, D.C., where the published rate moved from $1,354 to $1,682. Baltimore’s average fell
+slightly. This is why the price level and the annual change both matter.
+ Metro                           2025 $/hr         2026 $/hr           Change            2027 at +9%           2027 if repeated
+ New York                            $1,795            $2,038          +13.5%                   $2,221                      $2,314
+ Chicago                             $1,697            $1,907          +12.4%                   $2,079                      $2,143
+ Los Angeles                         $1,601            $1,753           +9.5%                   $1,911                      $1,919
+ Washington, D.C.                    $1,354            $1,682          +24.2%                   $1,833                      $2,089
+ San Francisco                       $1,328            $1,586          +19.4%                   $1,729                      $1,894
+ Boston                              $1,347            $1,507          +11.9%                   $1,643                      $1,686
+ Seattle                             $1,175            $1,261           +7.3%                   $1,374                      $1,353
+ Baltimore                           $1,242            $1,229           −1.0%                   $1,340                      $1,216
+ Atlanta                               $953            $1,031           +8.2%                   $1,124                      $1,115
+ Kansas City                           $790              $823           +4.2%                      $897                      $857
+2026 is January–June against 2025 full-year rates. Changes are calculated from the published dollar values and can
+reflect a different mix of partners. Los Angeles uses $1,601 from the 2025 map and bar chart. The 2025 narrative gives
+a conflicting figure. The final columns illustrate the Am Law 100 base assumption and a repeat of each city’s own
+change. Neither is a surveyed city forecast.21
+
+How to use a metro comparison
+A 9% increase would add about $183 an hour to New York’s average and $74 to Kansas City’s. For
+200 partner hours, the increases are about $36,684 and $14,814. The same percentage can warrant
+very different attention in a budget review.
+Record the performing lawyer’s office as well as the venue and the firm’s pricing arrangement. A
+national rate card can apply even when the matter is heard in a less expensive city. When a firm
+proposes moving work between offices, compare the full team and hours, including any necessary
+local counsel.
+
+
+
+
+21 Brightflag, 2025 Law Firm Billing Rates Report, metro exhibit, p. 9 / Brightflag, 2026 partner rates by metro, chart /
+Brightflag, 2026 Law Firm Billing Rates Report, methodology and exhibits
+
+
+                                                                                                      U.S. outside counsel rates   9
+StandardAero Legal Department
+
+
+
+9. Regional and state patterns
+For broad coverage beyond the large metros, the two Clio editions allow a like-definition
+comparison of published state lawyer averages. The four regional summaries below give equal
+weight to each state-level percentage change, including D.C. in the South. They describe local
+variation independently of the number of lawyers or hours in each state.
+ Region                        Areas               Median change                  Lowest change                 Highest change
+ Northeast                          9                         +4.8%                     NJ −3.9%                     NH +11.1%
+ Midwest                           12                         +4.3%                    ND −0.6%                        IA +9.6%
+ South                             17                         +4.2%                     AL +0.4%                       SC +9.8%
+ West                              13                         +4.5%                    WY −1.6%                        ID +7.2%
+Author calculations using unadjusted 2025 and 2026 Clio lawyer rates. These regional figures are medians of state
+changes. They are not a spend-weighted U.S. result.22
+
+Where the two geographic measures diverge
+New York’s statewide lawyer average reached $440, while its large-firm metro partner average
+exceeded $2,000. In Illinois, the statewide average rose from $349 to $361, about 3.4%, while
+Chicago’s Am Law 100 partner average rose 12.4%. A single state factor would understate the latter
+market and could overstate the increase for local counsel.23
+For a mixed panel, use the state table for a broad local practice, the metro partner table for a
+national firm, and the matched specialist for scarce expertise. Geographic comparisons are strongest
+when both the office and the commercial terms are comparable. A published statewide decline can
+reflect changes in the mix of firms or practices.
+Illustrative regional decision
+An Indianapolis regional firm requesting 6% can be compared with Indiana’s statewide movement
+from $290 to $306 (+5.5%) and the midsize worked-rate benchmark of 5.4%. A Chicago-based
+national transaction partner on the same company’s matter would call for a different peer group.
+Applying 6% or 12.4% to both lawyers would lose that distinction.24
+
+
+
+
+22 Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October
+2026 tables
+23 Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October
+2026 tables / Brightflag, 2026 partner rates by metro, chart / Brightflag, 2025 Law Firm Billing Rates Report, metro exhibit, p. 9
+24 Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October
+2026 tables / Thomson Reuters Institute, Q3 2026 midsize firm analysis
+
+
+                                                                                                    U.S. outside counsel rates   10
+StandardAero Legal Department
+
+
+
+10. Applying the findings to StandardAero
+Build the rate allowance on the portion of 2027 work that will be billed by the hour. For each
+continuing timekeeper, multiply forecast hours by the difference between the approved or proposed
+2027 net rate and the comparable 2026 net rate. Use only the hours falling after the effective date.
+Illustration using $1 million in continuing hourly fees
+Illustrative 2026-priced work                                   Fee share          Base change               Extra cost
+Small local practices                                                 20%                  2.0%                   $4,000
+Regional / midsize counsel                                            40%                  5.5%                 $22,000
+Am Law 100, diversified work                                          30%                  9.0%                 $27,000
+Elite specialist work                                                 10%                 12.0%                 $12,000
+Total at constant hours and mix                                      100%                  6.5%                 $65,000
+Hypothetical mix for illustration only. Each fee dollar appears in one row. Using the low and high cases from page 1
+produces $38,000 and $94,000, respectively. The example was not fitted to StandardAero’s invoices.
+
+Rate review in Legal Tracker
+Compare the same firm, lawyer, office, seniority, currency and matter. Show last approved rate,
+proposed rate, effective date, discount and prior-year hours. Flag promotions, new timekeepers and
+office moves separately. A change in seniority can be a real budget cost even when it is excluded
+from a same-class market comparison.
+Apply discounts before calculating the change. For example, $1,000 less 10% gives a $900 current
+net rate. A new $1,100 rate less 15% is $935, an increase of 3.9%. If the $35 change takes effect
+July 1 and 100 of 200 projected hours fall after that date, the incremental cost is $3,500.
+For litigation, compare phase budgets and expected hours alongside the timekeeper schedule. For
+recurring employment advice, use the established team and historical hours. For patent prosecution
+or a capped engagement, compare the agreed fee per deliverable and track any new exclusions.
+Budget new matters, closures, foreign exchange, expenses and volume separately.
+As 2027 bills arrive, calculate a fixed-hours rate index for continuing lawyers and a separate
+effective hourly rate using actual fees and hours. The first isolates price. The second shows what
+changes in staffing, write-downs and matter mix did to actual cost.
+
+
+
+
+                                                                                           U.S. outside counsel rates   11
+StandardAero Legal Department
+
+
+
+Appendix A. State lawyer rates, Alabama to Missouri
+The two right columns show hypothetical 2027 hourly rates. The first applies the local-firm 2%
+base case to a broad lawyer average. The second assumes each state repeats its own 2025–26
+percentage change, using the unrounded rate. Actual company rates can differ materially from both
+illustrations.
+State or district                     2025          2026        Change          2027 at +2%           2027 if trend repeats
+Alabama                               $250          $251          +0.4%                  $256                            $252
+Alaska                                $329          $341          +3.6%                  $348                            $353
+Arizona                               $325          $330          +1.5%                  $337                            $335
+Arkansas                              $269          $285          +5.9%                  $291                            $302
+California                            $420          $430          +2.4%                  $439                            $440
+Colorado                              $319          $337          +5.6%                  $344                            $356
+Connecticut                           $404          $433          +7.2%                  $442                            $464
+Delaware                              $472          $506          +7.2%                  $516                            $542
+District of Columbia                  $490          $498          +1.6%                  $508                            $506
+Florida                               $351          $378          +7.7%                  $386                            $407
+Georgia                               $363          $372          +2.5%                  $379                            $381
+Hawaii                                $337          $352          +4.5%                  $359                            $368
+Idaho                                 $304          $326          +7.2%                  $333                            $350
+Illinois                              $349          $361          +3.4%                  $368                            $373
+Indiana                               $290          $306          +5.5%                  $312                            $323
+Iowa                                  $250          $274          +9.6%                  $279                            $300
+Kansas                                $311          $328          +5.5%                  $335                            $346
+Kentucky                              $244          $253          +3.7%                  $258                            $262
+Louisiana                             $265          $278          +4.9%                  $284                            $292
+Maine                                 $254          $264          +3.9%                  $269                            $274
+Maryland                              $361          $376          +4.2%                  $384                            $392
+Massachusetts                         $331          $360          +8.8%                  $367                            $392
+Michigan                              $296          $305          +3.0%                  $311                            $314
+Minnesota                             $325          $342          +5.2%                  $349                            $360
+Mississippi                           $248          $250          +0.8%                  $255                            $252
+Missouri                              $300          $314          +4.7%                  $320                            $329
+Nominal U.S. dollars per lawyer hour, before local purchasing-power adjustments. The observed change is between the
+2025 and 2026 published tables. Rates and percentage changes are rounded for display.25
+
+
+
+25 Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October
+2026 tables
+
+
+                                                                                                U.S. outside counsel rates   12
+StandardAero Legal Department
+
+
+
+Appendix A. State lawyer rates, Montana to Wyoming
+The first two dollar columns are published rates. The final two are calculations. A decline in the last
+column means only that repeating the most recent observed change would lower the statewide
+average.
+State or district                     2025          2026        Change          2027 at +2%           2027 if trend repeats
+Montana                               $258          $273          +5.8%                  $278                            $289
+Nebraska                              $261          $274          +5.0%                  $279                            $288
+Nevada                                $325          $338          +4.0%                  $345                            $352
+New Hampshire                         $289          $321        +11.1%                   $327                            $357
+New Jersey                            $363          $349          −3.9%                  $356                            $336
+New Mexico                            $280          $281          +0.4%                  $287                            $282
+New York                              $420          $440          +4.8%                  $449                            $461
+North Carolina                        $315          $328          +4.1%                  $335                            $342
+North Dakota                          $324          $322          −0.6%                  $328                            $320
+Ohio                                  $276          $287          +4.0%                  $293                            $298
+Oklahoma                              $278          $294          +5.8%                  $300                            $311
+Oregon                                $324          $344          +6.2%                  $351                            $365
+Pennsylvania                          $311          $316          +1.6%                  $322                            $321
+Rhode Island                          $368          $387          +5.2%                  $395                            $407
+South Carolina                        $297          $326          +9.8%                  $333                            $358
+South Dakota                          $251          $256          +2.0%                  $261                            $261
+Tennessee                             $298          $307          +3.0%                  $313                            $316
+Texas                                 $367          $380          +3.5%                  $388                            $393
+Utah                                  $335          $355          +6.0%                  $362                            $376
+Vermont                               $279          $283          +1.4%                  $289                            $287
+Virginia                              $378          $395          +4.5%                  $403                            $413
+Washington                            $344          $363          +5.5%                  $370                            $383
+West Virginia                         $196          $205          +4.6%                  $209                            $214
+Wisconsin                             $278          $287          +3.2%                  $293                            $296
+Wyoming                               $309          $304          −1.6%                  $310                            $299
+USD per lawyer hour. The 2% case is a common local-firm planning assumption. The repeat-trend case illustrates
+sensitivity to state-specific history. Neither is an independently surveyed 2027 state forecast. 26
+
+
+
+
+26 Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October
+2026 tables
+
+
+                                                                                                U.S. outside counsel rates   13
+StandardAero Legal Department
+
+
+
+Appendix B. Lawyer rates across 30 practice areas
+Clio’s general-market averages cover a wider mix of clients and firms than the corporate invoice
+sources. The last column illustrates 2027 if the change between editions repeats, including
+decreases. The corporate practice and firm-tier assumptions in the main report are better matched to
+national commercial engagements.
+Practice area                                              2025           2026           Change              2027 if repeated
+Administrative Law                                         $329           $350             +6.4%                             $372
+Appellate                                                  $325           $313             −3.7%                             $301
+Bankruptcy                                                 $456           $481             +5.5%                             $507
+Business Formation / Compliance                            $377           $400             +6.1%                             $424
+Civil Litigation                                           $351           $368             +4.8%                             $386
+Civil Rights / Constitutional Law                          $380           $386             +1.6%                             $392
+Collections & Debt                                         $320           $339             +5.9%                             $359
+Commercial / Sale of Goods                                 $411           $426             +3.6%                             $442
+Construction                                               $314           $324             +3.2%                             $334
+Contracts                                                  $369           $384             +4.1%                             $400
+Corporate Litigation                                       $460           $484             +5.2%                             $509
+Criminal                                                   $217           $219             +0.9%                             $221
+Elder Law                                                  $293           $308             +5.1%                             $324
+Employment / Labor                                         $385           $388             +0.8%                             $391
+Family                                                     $343           $357             +4.1%                             $372
+Government                                                 $248           $254             +2.4%                             $260
+Immigration                                                $361           $377             +4.4%                             $394
+Insurance                                                  $218           $225             +3.2%                             $232
+Intellectual Property                                      $450           $461             +2.4%                             $472
+Juvenile                                                   $133           $132             −0.8%                             $131
+Mediation / Arbitration                                    $366           $393             +7.4%                             $422
+Medical Malpractice                                        $247           $266             +7.7%                             $286
+Personal Injury                                            $335           $324             −3.3%                             $313
+Real Estate                                                $374           $399             +6.7%                             $426
+Small Claims                                               $260           $307            +18.1%                             $362
+Tax                                                        $440           $446             +1.4%                             $452
+Traffic Offenses                                           $326           $345             +5.8%                             $365
+Trusts                                                     $394           $419             +6.3%                             $446
+Wills & Estates                                            $370           $391             +5.7%                             $413
+Workers’ Compensation                                      $180           $187             +3.9%                             $194
+USD per lawyer hour. Calculations use unrounded changes between nominal published averages. Practice-area
+composition can change. The broad Government category does not isolate federal procurement. 27
+
+
+
+
+27 Clio, 2025 Legal Trends Report, appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October
+2026 tables
+
+
+                                                                                                U.S. outside counsel rates     14
+StandardAero Legal Department
+
+
+
+Appendix C. Federal price indices by legal service
+The U.S. Bureau of Labor Statistics provides an independent measure of prices received for legal
+services. The October 2026 all-offices index was 6.3% above October 2025. Business and
+commercial services rose faster, at 8.3%, while labor and employment services rose 5.8%. The
+latest October observations were preliminary as of the research date.
+U.S. service category                                           Oct. 2025 index         Oct. 2026 index                Change
+Offices of lawyers, all services                                         318.794                 339.003                 +6.3%
+Business and commercial                                                  195.833                 212.019                 +8.3%
+Bankruptcy and other business/commercial                                 196.850                 214.064                 +8.7%
+Real estate                                                              290.992                 312.847                 +7.5%
+Civil negligence, all                                                    242.036                 255.967                 +5.8%
+Civil negligence, defendant representation                               308.304                 331.955                 +7.7%
+Civil negligence, plaintiff representation                               167.148                 172.288                 +3.1%
+Tax                                                                      210.976                 225.714                 +7.0%
+Intellectual property                                                    186.034                 197.754                 +6.3%
+Labor and employment                                                     141.156                 149.308                 +5.8%
+Wills, estate planning and probate                                       268.544                 285.134                 +6.2%
+Not seasonally adjusted. Calculations use the 12-month difference between indices in the same series. Category index
+bases differ. The magnitudes of the index levels themselves cannot be compared across categories. 28
+
+What the federal index adds
+For employment work, three credible numbers answer three different questions. The federal price
+series rose 5.8%. Clio’s broad-market lawyer average rose 0.8% between report editions. A
+published New Jersey engagement held one employment counsel’s $295 rate flat for 2027. The best
+comparator depends on whether the decision concerns a category budget, a local market or an
+individual retainer.29
+The same distinction matters for IP. The federal series rose 6.3%, between the 13.9% partner
+increase and 4.7% associate increase recorded on LegalVIEW invoices. A single IP allowance may
+conceal a much higher increase on a partner-led matter and a smaller increase on work delegated to
+associates.30
+
+
+
+
+28 U.S. Bureau of Labor Statistics, Producer Price Index, Legal Services, October 2026 / Federal Reserve Bank of St. Louis, BLS
+PPI, October 2026 professional-services table
+29 Federal Reserve Bank of St. Louis, BLS PPI, October 2026 professional-services table / Clio, 2025 Legal Trends Report,
+appendix A, state and practice tables / Clio, Compare Average Lawyer Hourly Rates, October 2026 tables / Township of Nutley,
+November 17, 2025 resolutions, employment counsel / Township of Nutley, November 5, 2026 resolutions, employment counsel
+30 Federal Reserve Bank of St. Louis, BLS PPI, October 2026 professional-services table / Wolters Kluwer, LegalVIEW Insights,
+Q4 2026 findings
+
+
+                                                                                                 U.S. outside counsel rates   15
+StandardAero Legal Department
+
+
+
+Appendix D. Sources and interpretation
+Research closed December 8, 2026. The sources linked in the footnotes include firm financial
+panels, corporate paid invoices, billed-rate surveys, small-practice platforms and public meeting and
+court records. Source selection favored a defined observation period and an identifiable rate
+measure.
+Evidence                    Best use                               Principal limitation
+Bureau of Labor Statistics Independent U.S. producer price         Industry prices include different types of legal
+                           indices by legal service.               services and billing arrangements.
+Kiplinger and LawVision     National forward view and direction One is an editorial forecast. The other reports
+                            of law firm pricing.                respondent expectations and prior increases.
+PERSUIT                     What participating firms requested     Proposals can change before rates take effect. No
+                            from corporate buyers.                 matched request-to-approval estimate was used.
+Thomson Reuters             Year-over-year growth in agreed        Participating firms and non-contingent billable
+Institute                   rates by revenue segment.              matters. Firm financial data have a different
+                                                                   denominator from corporate invoices.
+CounselLink, Brightflag     Corporate client rates by role,        Customer panels differ. CounselLink uses paid
+and LegalVIEW               revenue tier, city or practice.        invoices. Brightflag uses billed rates and compares
+                                                                   a partial 2026 with full prior years.
+Clio and 8am                Broad local-market levels and          Platform users have their own client mix. Clio
+                            recurring small-practice activity.     averages can move when the mix changes. 8am’s
+                                                                   firm sizes count employees.
+State bar and AIPLA         Detailed local-office and specialist   Historical survey responses. Some city and
+                            comparisons with sample sizes.         specialty cells have few respondents.
+Public fee schedules and    Direct evidence of specified terms     Public-sector discounts, multi-year schedules and
+court filings               for named engagements.                 Chapter 11 engagements limit transfer to
+                                                                   commercial work.
+
+What a more precise 2027 benchmark would require
+A reliable city-by-specialty-by-size estimate would require sufficient 2026 and 2027 observations
+for matched lawyers, rates net of discounts, and the effective date for each client. No public dataset
+reviewed supplied those cross-classified outcomes by the cutoff. Where comparable public
+observations run out, the report labels a scenario or gives the nearest defensible comparator.
+The base cases express judgment, and the two appendices use simple arithmetic illustrations.
+Applying the same rate twice, once for geography and again for specialty, would overstate the
+result. A change in national demand, matter volume, or client spend is not evidence of the same
+change in hourly rates.
+
+
+
+
+                                                                                           U.S. outside counsel rates   16
+
